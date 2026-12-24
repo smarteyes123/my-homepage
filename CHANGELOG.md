@@ -2,6 +2,7 @@
 
 ## 2026-12-24
 
+- 2026-12-24 09:34｜Claude Opus 5.6｜vercel.json 全站加防嵌套响应头（仅允许本站自己嵌入）；cf.html 的 Chart.js 4.4.0 加完整性校验（integrity，已与 npm 官方包核对一致）。
 - 2026-12-24 09:14｜Claude Opus 5.6｜删除无人引用的旧联系表单备份页 fly/contact_backup.html（页内仍有 Apps Script 提交地址，且可公开访问）。
 
 ## 2026-11-25
